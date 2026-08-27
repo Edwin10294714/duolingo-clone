@@ -1,0 +1,17 @@
+export const colors = {
+  canvas: "#FFFFFF",
+  ink: "#050A30",
+  body: "#626B86",
+  muted: "#E8EAF2",
+  mutedDark: "#C8CDDA",
+  accent: "#5B3BFF",
+  accentDark: "#4B2EF4",
+  accentSoft: "#EEEAFE",
+  bubbleBlue: "#EFF8FF",
+  bubbleViolet: "#F5F2FF",
+  bubblePeach: "#FFF2EB",
+  hello: "#071026",
+  hola: "#4A2DFF",
+  nihao: "#FF4A32",
+  fox: "#FF8A00",
+} as const;

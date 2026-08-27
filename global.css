@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .screen__canvas {
+    @apply flex-1 bg-lingua-canvas;
+  }
+
+  .onboarding__content {
+    @apply flex-1 px-lingua-screen pt-7 pb-10;
+  }
+
+  .onboarding__brand-row {
+    @apply mt-16 flex-row items-center justify-center gap-3;
+  }
+
+  .onboarding__logo {
+    @apply h-[70px] w-[70px];
+  }
+
+  .onboarding__brand-text {
+    @apply font-rounded text-lingua-brand text-lingua-ink;
+  }
+
+  .onboarding__headline {
+    @apply mt-[76px] font-rounded text-lingua-hero text-lingua-ink;
+  }
+
+  .onboarding__headline-accent {
+    @apply text-lingua-accent;
+  }
+
+  .onboarding__body {
+    @apply mt-5 font-sans text-lingua-copy text-lingua-body;
+  }
+
+  .onboarding__stage {
+    @apply relative mt-8 h-[472px] items-center justify-end;
+  }
+
+  .onboarding__mascot {
+    @apply h-[450px] w-[420px];
+  }
+
+  .onboarding__bubble {
+    @apply absolute rounded-lingua-md px-6 py-4 shadow-lingua-soft;
+  }
+
+  .onboarding__bubble--hello {
+    @apply left-0 top-[42px] bg-lingua-bubbleBlue;
+  }
+
+  .onboarding__bubble--hola {
+    @apply right-5 top-0 bg-lingua-bubbleViolet;
+  }
+
+  .onboarding__bubble--nihao {
+    @apply right-0 top-[144px] bg-lingua-bubblePeach;
+  }
+
+  .onboarding__bubble-text {
+    @apply font-rounded text-lingua-bubble text-lingua-hello;
+  }
+
+  .onboarding__bubble-text--hola {
+    @apply text-lingua-hola italic;
+  }
+
+  .onboarding__bubble-text--nihao {
+    @apply text-lingua-nihao;
+  }
+
+  .onboarding__pagination {
+    @apply mt-10 flex-row items-center justify-center gap-3;
+  }
+
+  .onboarding__pagination-dot {
+    @apply h-4 w-4 rounded-full bg-lingua-muted;
+  }
+
+  .onboarding__pagination-dot--active {
+    @apply bg-lingua-accent;
+  }
+
+  .button__primary {
+    @apply h-lingua-button flex-row items-center justify-center rounded-lingua-lg bg-lingua-accent px-8;
+  }
+
+  .button__primary-text {
+    @apply flex-1 text-center font-rounded text-lingua-button text-white;
+  }
+}
